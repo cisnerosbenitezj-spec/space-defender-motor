@@ -72,5 +72,8 @@ public class Main {
         motor.gameOver();
 
         System.out.println("\n--- Partida simulada finalizada ---");
+        System.out.println("CAMBIO DE PRUEBA");
+        System.out.println("CAMBIO REAL PARA SEPARAR RAMAS");
+        System.out.println("FEATURE TEST FIX - CAMBIO REAL");
     }
 }
